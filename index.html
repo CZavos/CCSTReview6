@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Networking Review Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section id="start" class="screen">
+    <h1>Networking Review Quiz</h1>
+    <p>12 practice questions on switch forwarding, UDP vs. TCP, hexadecimal addressing, SQL injection and XSS, network commands, ARP, troubleshooting methods and patching. Questions and answer choices are shuffled every time. After each answer you see the correct answer and why every choice is right or wrong.</p>
+    <button id="startBtn">Start quiz</button>
+  </section>
+  <section id="quiz" class="screen" hidden>
+    <div class="bar"><div id="fill"></div></div>
+    <p id="progress"></p>
+    <h2 id="qText"></h2>
+    <p id="hint" class="hint"></p>
+    <div id="answers"></div>
+    <p id="ansErr" class="err" hidden></p>
+    <div id="feedback" class="fb" hidden></div>
+    <button id="actionBtn">Check answer</button>
+  </section>
+  <section id="results" class="screen" hidden>
+    <h1 id="score"></h1>
+    <h2>Score by topic</h2>
+    <div id="topics" class="topics"></div>
+    <button id="retryBtn">Try again with a new shuffle</button>
+  </section>
+</main>
+<script src="quiz.js"></script>
+</body>
+</html>
